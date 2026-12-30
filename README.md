@@ -83,6 +83,7 @@ certutil -hashfile MiniIDM_TurboPro_Setup_v1.1.exe SHA256
 | :--- | :--- | :--- |
 | `MiniIDM_TurboPro_Setup_v1.1.exe` | `9c42e8525e50a17d03e31bc14010ea09e74fccb4036b5de37b8486d900ebe7ea` | [View Scan Report](https://www.virustotal.com/gui/file/9c42e8525e50a17d03e31bc14010ea09e74fccb4036b5de37b8486d900ebe7ea) |
 
+
 📝 Changelog
 v1.1 (December 2026)
 Expanded built-in media downloader support (11 major video & audio platforms).
