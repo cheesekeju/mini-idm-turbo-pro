@@ -35,6 +35,9 @@ For online videos and audio, it integrates **`yt-dlp`** and **`FFmpeg`** directl
 
 ---
 
+<img width="1058" height="579" alt="Screenshot_36" src="https://github.com/user-attachments/assets/f003c32f-ab52-486c-9e8a-17a4a60201b4" />
+
+
 ## ⬇️ Download
 
 Get the latest Windows installer from the **Releases** page:
