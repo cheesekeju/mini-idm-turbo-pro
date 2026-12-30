@@ -52,6 +52,8 @@ For online videos and audio, it integrates **`yt-dlp`** and **`FFmpeg`** directl
 ## 📸 Screenshots
 
 <img width="1058" height="579" alt="Screenshot_36" src="https://github.com/user-attachments/assets/f003c32f-ab52-486c-9e8a-17a4a60201b4" />
+<img width="1056" height="568" alt="Screenshot_38" src="https://github.com/user-attachments/assets/c5102c16-7794-4281-bfbc-555d3a36ae7c" />
+
 
 ---
 
