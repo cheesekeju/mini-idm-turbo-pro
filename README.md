@@ -84,26 +84,23 @@ certutil -hashfile MiniIDM_TurboPro_Setup_v1.1.exe SHA256
 | `MiniIDM_TurboPro_Setup_v1.1.exe` | `9c42e8525e50a17d03e31bc14010ea09e74fccb4036b5de37b8486d900ebe7ea` | [View Scan Report](https://www.virustotal.com/gui/file/9c42e8525e50a17d03e31bc14010ea09e74fccb4036b5de37b8486d900ebe7ea) |
 
 
-📝 Changelog
-v1.1 (December 2026)
-Expanded built-in media downloader support (11 major video & audio platforms).
+## 📝 Changelog
 
-General improvements and bug fixes.
+### v1.1 (December 2026)
+- Expanded built-in media downloader support (11 major video & audio platforms).
+- General improvements and bug fixes.
 
-v1.0 (December 2026)
-Initial public release.
+### v1.0 (December 2026)
+- Initial public release.
+- Multi-threaded segmented downloading via `aria2c`.
+- Built-in media downloader powered by `yt-dlp` and `FFmpeg`.
+- Bandwidth limiter, download history, settings persistence, and system tray support.
 
-Multi-threaded segmented downloading via aria2c.
+---
 
-Built-in media downloader powered by yt-dlp and FFmpeg.
+## 💬 Support & License
 
-Bandwidth limiter, download history, settings persistence, and system tray support.
-
-💬 Support & License
-Bug Reports & Feedback: Open an issue in the Issues tab on this repository.
-
-Support Development: If you find this tool useful, you can support future updates via the Support Dev button inside the app.
-
-Privacy: Runs locally on your computer and does not collect, track, or upload personal browsing data.
-
-License: Freeware (Closed Source). Free to download and use; redistribution with modifications or bundling with adware is prohibited.
+- **Bug Reports & Feedback:** Open an issue in the **Issues** tab on this repository.
+- **Support Development:** If you find this tool useful, you can support future updates via the **Support Dev** button inside the app.
+- **Privacy:** Runs locally on your computer and does not collect, track, or upload personal browsing data.
+- **License:** **Freeware (Closed Source)**. Free to download and use; redistribution with modifications or bundling with adware is prohibited.
