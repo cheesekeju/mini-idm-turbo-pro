@@ -39,7 +39,7 @@ For online videos and audio, it integrates **`yt-dlp`** and **`FFmpeg`** directl
 
 Get the latest Windows installer from the **Releases** page:
 
-* **[Download Mini IDM Turbo Pro v1.0.0 (Windows Installer)](https://github.com/cheesekeju/mini-idm-turbo-pro/releases/latest)**
+* **[Download Mini IDM Turbo Pro v1.0 (Windows Installer)](https://github.com/cheesekeju/mini-idm-turbo-pro/releases/latest)**
 
 ### System Requirements
 * **OS:** Windows 10 or Windows 11 (64-bit)
