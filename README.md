@@ -1,2 +1,76 @@
-# mini-idm-turbo-pro
-Fast, lightweight, and free Windows download manager with multi-connection acceleration and video downloader
+# Mini IDM Turbo Pro
+
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blue?logo=windows)
+![Version](https://img.shields.io/badge/Version-v1.0.0-green)
+![License](https://img.shields.io/badge/License-Freeware-lightgrey)
+
+**Mini IDM Turbo Pro** is a lightweight, fast, and free Windows download manager built to accelerate everyday file downloads and simplify media grabbing from popular websites—all in one clean desktop interface with zero ads or bundleware.
+
+---
+
+## 🎯 What It Does
+
+Mini IDM Turbo Pro acts as a reliable replacement for basic browser downloaders. Instead of downloading files through a single slow connection, it splits direct file downloads into multiple segments in parallel using **`aria2c`**, helping you reach faster, more stable speeds with pause and resume support.
+
+For online videos and audio, it integrates **`yt-dlp`** and **`FFmpeg`** directly into the app, allowing you to grab and merge media from platforms like YouTube, X (Twitter), TikTok, and Instagram without relying on sketchy third-party converter websites.
+
+---
+
+## ✨ Key Features
+
+### ⚡ Fast Segmented Downloading
+* **Multi-Connection Engine:** Uses `aria2c` JSON-RPC to split direct downloads into multiple simultaneous segments for maximum speed.
+* **Pause & Resume Support:** Safely pause large downloads and resume them later without starting over.
+* **Speed Limiter:** Built-in bandwidth limiter so you can cap download speeds and keep your internet smooth for browsing, streaming, or gaming.
+
+### 🎬 Built-in Media & Video Downloader
+* **Multi-Platform Support:** Download videos and audio from YouTube, X (Twitter), TikTok, Instagram, and other supported sites powered by `yt-dlp`.
+* **Automatic Merging:** Uses `FFmpeg` in the background to combine separate video and audio streams cleanly into ready-to-play files.
+
+### 🖥️ Smart Desktop Workflow
+* **Local Integration Server:** Runs a lightweight local server (port `9666`) for smooth link handling and integration.
+* **System Tray Support:** Minimize the app to the Windows system tray to keep downloads running quietly in the background without cluttering your taskbar.
+* **History & Settings Persistence:** Automatically remembers your completed download history and custom preferences across sessions.
+* **Clean, Ad-Free Interface:** Lightweight desktop UI with no pop-ups, no toolbars, and no hidden software bundled in the installer.
+
+---
+
+## ⬇️ Download
+
+Get the latest Windows installer from the **Releases** page:
+
+* **[Download Mini IDM Turbo Pro v1.0.0 (Windows Installer)](https://github.com/cheesekeju/mini-idm-turbo-pro/releases/latest)**
+
+### System Requirements
+* **OS:** Windows 10 or Windows 11 (64-bit)
+* **Storage:** ~150 MB free disk space
+* **Internet:** Active connection required for downloading files and media
+
+---
+
+## 🔐 File Verification & Security
+
+Because this software is distributed as freeware without a commercial EV code-signing certificate, Windows SmartScreen or some antivirus programs may display an unrecognized-app warning on first run. You can verify the installer integrity using the **VirusTotal** scan link and **SHA-256 checksum** provided alongside the file on the Releases page.
+
+**Verify on Windows (Command Prompt):**
+```cmd
+certutil -hashfile MiniIDM_TurboPro_Setup_v1.0.0.exe SHA256
+
+📝 Changelog
+v1.0.0 (December 2026)
+Initial public release.
+
+Multi-threaded segmented downloading via aria2c.
+
+Built-in media downloader powered by yt-dlp and FFmpeg.
+
+Bandwidth limiter, download history, settings persistence, and system tray support.
+
+💬 Support & License
+Bug Reports & Feedback: Open an issue in the Issues tab on this repository.
+
+Support Development: If you find this tool useful, you can support future updates via the Support Dev button inside the app.
+
+Privacy: Runs locally on your computer and does not collect, track, or upload personal browsing data.
+
+License: Freeware (Closed Source). Free to download and use; redistribution with modifications or bundling with adware is prohibited.
